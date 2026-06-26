@@ -1,0 +1,13 @@
+
+services:
+  # Streamlit Q&A Web Application
+  web-app:
+    build: .
+    container_name: qa-streamlit-app
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./faiss_db:/app/faiss_db
+    restart: unless-stopped

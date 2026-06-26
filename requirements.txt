@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-community
+langchain-anthropic
+langchain-voyageai
+faiss-cpu
+pypdf
+python-dotenv
